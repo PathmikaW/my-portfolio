@@ -747,6 +747,20 @@ export const blogSeries: BlogSeries[] = [
         tags: ['Planting', 'DIY'],
         cover: 'https://cdn-images-1.medium.com/max/1024/1*SUSpJ8uNxFMzum3DDuVHEg.jpeg',
       },
+      {
+        entry: 30,
+        title: 'Zone B Gets Its Feed, and a Plan for Sturdier Doors',
+        highlights: [
+          "Finished feeding both zones with Albert's solution",
+          'Sealed up drip tape leaks with new O-rings',
+          'Settled on a sturdier wooden design for the zone doors',
+          'Juggled MSc lectures and signing on a new job offer',
+        ],
+        url: 'https://medium.com/@pathmikaweerarathna/garden-diary-30-zone-b-gets-its-feed-and-a-plan-for-sturdier-doors-0f21edc36a79',
+        date: '2026-12-03',
+        tags: ['Plant Health', 'Irrigation'],
+        cover: 'https://cdn-images-1.medium.com/max/1024/1*Fr4Ci-F-bEWeNZNzRsmERQ.jpeg',
+      },
     ],
   },
   {
