@@ -761,6 +761,19 @@ export const blogSeries: BlogSeries[] = [
         tags: ['Plant Health', 'Irrigation'],
         cover: 'https://cdn-images-1.medium.com/max/1024/1*Fr4Ci-F-bEWeNZNzRsmERQ.jpeg',
       },
+      {
+        entry: 31,
+        title: 'The Zone Doors Get Their Zippers, and Full Feed for Both Beds',
+        highlights: [
+          'Sealed up the fence gaps',
+          'Swapped a planned wooden door for a simple zipper one, which worked great',
+          'Hand-fed yaramila complex to every plant across both zones, rain and all',
+        ],
+        url: 'https://medium.com/@pathmikaweerarathna/garden-diary-31-the-zone-doors-get-their-zippers-and-full-feed-for-both-beds-c32ffdf98bd0',
+        date: '2026-12-10',
+        tags: ['DIY', 'Plant Health'],
+        cover: 'https://cdn-images-1.medium.com/max/1024/1*8uZyeIrHgVanBydvQkYTMA.jpeg',
+      },
     ],
   },
   {
