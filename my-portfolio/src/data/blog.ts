@@ -774,6 +774,20 @@ export const blogSeries: BlogSeries[] = [
         tags: ['DIY', 'Plant Health'],
         cover: 'https://cdn-images-1.medium.com/max/1024/1*8uZyeIrHgVanBydvQkYTMA.jpeg',
       },
+      {
+        entry: 32,
+        title: 'Pruning Begins, and the First Chili n Brinjal Flowers Appear',
+        highlights: [
+          'Started pruning the chili beds',
+          'Sprayed mancozeb for disease control',
+          'Set up yarn helper lines, all while juggling MSc exams',
+          'The first chili flowers are finally showing up',
+        ],
+        url: 'https://medium.com/@pathmikaweerarathna/garden-diary-32-pruning-begins-and-the-first-chili-n-brinjal-flowers-appear-400d2864115f',
+        date: '2026-12-16',
+        tags: ['Plant Health', 'Pest Control'],
+        cover: 'https://cdn-images-1.medium.com/max/1024/1*Ob4N8pcWk-bhXq4H2-zhMQ.jpeg',
+      },
     ],
   },
   {
