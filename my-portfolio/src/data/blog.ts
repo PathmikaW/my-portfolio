@@ -788,6 +788,19 @@ export const blogSeries: BlogSeries[] = [
         tags: ['Plant Health', 'Pest Control'],
         cover: 'https://cdn-images-1.medium.com/max/1024/1*Ob4N8pcWk-bhXq4H2-zhMQ.jpeg',
       },
+      {
+        entry: 33,
+        title: 'A Helper Joins, and the Fight Against Pests Begins',
+        highlights: [
+          'Hired our first helper to build out a new growing zone',
+          'Fought off ants, whiteflies, and stem worm across the chili and brinjal beds',
+          'Wrestled with a stubborn fertilizer injector',
+        ],
+        url: 'https://medium.com/@pathmikaweerarathna/garden-diary-33-a-helper-joins-and-the-fight-against-pests-begins-30b9db07c172',
+        date: '2026-12-23',
+        tags: ['Pest Control', 'Irrigation'],
+        cover: 'https://cdn-images-1.medium.com/max/1024/1*-5wFCgxJHpgMKqT8dynpYQ.jpeg',
+      },
     ],
   },
   {
