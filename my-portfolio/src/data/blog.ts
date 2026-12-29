@@ -801,6 +801,19 @@ export const blogSeries: BlogSeries[] = [
         tags: ['Pest Control', 'Irrigation'],
         cover: 'https://cdn-images-1.medium.com/max/1024/1*-5wFCgxJHpgMKqT8dynpYQ.jpeg',
       },
+      {
+        entry: 34,
+        title: 'The First Harvest, and Our First Sale',
+        highlights: [
+          "The milestone we've been working toward since day one",
+          'Our first harvest: 5 kg picked',
+          'Our first sale: 4.5 kg sold',
+        ],
+        url: 'https://medium.com/@pathmikaweerarathna/garden-diary-34-the-first-harvest-and-our-first-sale-760d92e2148c',
+        date: '2026-12-29',
+        tags: ['Harvest'],
+        cover: 'https://cdn-images-1.medium.com/max/1024/1*GF8pDHC0uC4ZrU2DiVogWg.jpeg',
+      },
     ],
   },
   {
