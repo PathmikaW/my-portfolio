@@ -814,6 +814,19 @@ export const blogSeries: BlogSeries[] = [
         tags: ['Harvest'],
         cover: 'https://cdn-images-1.medium.com/max/1024/1*GF8pDHC0uC4ZrU2DiVogWg.jpeg',
       },
+      {
+        entry: 35,
+        title: 'Fixing the Venturi Injector for Good',
+        highlights: [
+          'Closed out the farming year with a DIY fix',
+          'Rebuilt our fertilizer injector so it finally works on gravity alone',
+          'New job starts in January, but the harvest and the farm keep going',
+        ],
+        url: 'https://medium.com/@pathmikaweerarathna/garden-diary-35-fixing-the-venturi-injector-for-good-0f45fe98a3e5',
+        date: '2026-12-31',
+        tags: ['DIY', 'Irrigation'],
+        cover: 'https://cdn-images-1.medium.com/max/1024/1*NOohgBncX2A8HzT5yBLZvQ.jpeg',
+      },
     ],
   },
   {
