@@ -853,6 +853,20 @@ export const blogSeries: BlogSeries[] = [
         tags: ['React Native', 'Node.js', 'WebSockets', 'Performance'],
         cover: 'https://cdn-images-1.medium.com/max/1024/1*rbvVFQ8HitfTLTs6VMXNuw.png',
       },
+      {
+        entry: 2,
+        title: 'Four Months Between Two Jobs: Code, Study and a Farm From Zero',
+        highlights: [
+          'A planned career break after 5 years in software engineering',
+          'Built PulseCrypto on AWS and tried spec-driven work with Claude Code',
+          'Interviews with about 10 companies, and the right offer in November',
+          'Three raised beds grew into an acre of home farm and a first harvest',
+        ],
+        url: 'https://medium.com/@pathmikaweerarathna/four-months-between-two-jobs-code-study-and-a-farm-from-zero-a89935c5d62e',
+        date: '2026-12-31',
+        tags: ['Career Break', 'Year in Review'],
+        cover: 'https://cdn-images-1.medium.com/max/1024/1*IK1BtiiHTMw4D8CjTNlWfw.png',
+      },
     ],
   },
 ];
